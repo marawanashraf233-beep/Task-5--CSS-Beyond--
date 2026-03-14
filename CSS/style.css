@@ -1,0 +1,189 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    background-color: #000000;
+}
+
+.container {
+    width: 85%;
+    margin: auto;
+}
+
+.navbar .inner-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.navbar .inner-navbar .nav-list {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    list-style: none;
+}
+
+.signup a {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #77c1d2;
+    color: #000000;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 18px;
+}
+
+/* end nav bar */
+
+
+.hero {
+    height: 100vh;
+    background-color: #000000;
+}
+
+.hero .inner-hero {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.hero .hero-content {
+    padding: 0 80px;
+}
+
+.hero .hero-content h1 {
+    font-size: 80px;
+    color: white;
+    margin-bottom: 50px;
+    line-height: 90px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.hero .hero-content p {
+    color: white;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+}
+
+img {
+    width: 100%;
+}
+
+/* End Hero */
+
+.records {
+    background-color: #1c1c1c;
+}
+
+.records .container {
+    width: 80%;
+    margin: auto;
+}
+
+.records .inner-records {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 0;
+    font-size: 35px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.records .inner-records .item {
+    text-align: center;
+}
+
+/* End Records */
+
+.advantages {
+    background-color: #000000;
+}
+
+.advantages .container {
+    width: 80%;
+    margin: auto;
+}
+
+.advantages .cards {
+    display: flex;
+    margin-top: 20px;
+    gap: 30px;
+}
+.advantages .text-advantages {
+    color: white;
+    text-align: center;
+    padding: 80px 0;
+}
+
+.advantages .cards .card img {
+    width: 40px;
+}
+
+.advantages .cards .card .inner-card {
+    background-attachment: #181619;
+    padding: 50px;
+    height: 100%;
+    border-radius: 5px;
+}
+
+
+.advantages .cards .card .inner-card h4 {
+    font-size: 29px;
+    padding: 28px 0;
+    color: white;
+}
+
+
+.advantages .cards .card .inner-card p {
+    color: white;
+    font-size: 18px;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 0;
+}
+
+/* End Advantages */
+
+.features {
+    background-image: url(../bg.png);
+    padding: 160px 0;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-align: center;
+    color: white;
+}
+
+
+.features .container {
+    width: 80%;
+    margin: auto;
+}       
+
+.inner-features {
+    justify-content: center;
+    display: flex;
+    gap: 30px;
+}
+
+.features h2 {
+    font-size: 76px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-bottom: 50px;
+}
